@@ -19,13 +19,13 @@ Serie de videos cortos para TikTok con datos curiosos de tiempo, espacio e histo
 Detrás hay un **pipeline automatizado**: guion → voz con IA → animación con HTML/Remotion → render con FFmpeg,
 con más de 60 videos hechos así.
 
-Para los lives armé dos bots en Python que se manejan solos (repos privados):
+Para los lives armé dos bots en Python que se manejan solos:
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**📻 Radio Almanach en vivo**
+**📻 [Radio Almanach en vivo](https://github.com/HamiltonP2018/radio-live-almanach)**
 
 El público pide canciones por el chat de TikTok, los regalos las adelantan y los likes llenan una barra.
 Busca en YouTube Music, muestra la letra sincronizada y se controla desde un panel web.
@@ -35,7 +35,7 @@ Busca en YouTube Music, muestra la letra sincronizada y se controla desde un pan
 </td>
 <td width="50%" valign="top">
 
-**✨ Alma, anfitrionas IA**
+**✨ [Alma, anfitrionas IA](https://github.com/HamiltonP2018/alma-live-almanach)**
 
 Un elenco de personajes que lee el chat, contesta con voz, se acuerda de la gente y agradece los regalos.
 Varios modelos de lenguaje de respaldo, filtros de normas y moderación desde un panel.
