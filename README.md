@@ -5,9 +5,9 @@
 **Desarrollador de software en Colombia.** Construyo bots para lives de TikTok,
 herramientas con IA y aplicaciones web.
 
-[![TikTok](https://img.shields.io/badge/TikTok-@projectalmanach-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@projectalmanach)
-![Ubicación](https://img.shields.io/badge/📍-Colombia-FCD116)
-![Universidad del Cauca](https://img.shields.io/badge/🎓-Universidad%20del%20Cauca-0B3D91)
+[![TikTok](img/insignias/tiktok.svg)](https://www.tiktok.com/@projectalmanach)
+![Ubicación](img/insignias/ubicacion.svg)
+![Universidad del Cauca](img/insignias/universidad-del-cauca.svg)
 
 </div>
 
@@ -59,24 +59,24 @@ Marketplace que conecta productores campesinos con compradores: catálogo, mapa 
 
 ## 🛠️ Tecnologías
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+![Python](img/insignias/python.svg)
+![TypeScript](img/insignias/typescript.svg)
+![JavaScript](img/insignias/javascript.svg)
+![Java](img/insignias/java.svg)
+![C](img/insignias/c.svg)
 <br>
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
+![React](img/insignias/react.svg)
+![Angular](img/insignias/angular.svg)
+![Vite](img/insignias/vite.svg)
+![Tailwind](img/insignias/tailwind.svg)
+![Node.js](img/insignias/node-js.svg)
+![Spring Boot](img/insignias/spring-boot.svg)
 <br>
-![IA / LLM](https://img.shields.io/badge/IA%20·%20LLM-412991?logo=openai&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
+![IA / LLM](img/insignias/ia-llm.svg)
+![FFmpeg](img/insignias/ffmpeg.svg)
+![Linux](img/insignias/linux.svg)
+![Git](img/insignias/git.svg)
+![Arduino](img/insignias/arduino.svg)
 
 ## 🎓 De la universidad
 
